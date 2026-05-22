@@ -278,12 +278,3 @@ docker compose up -d --build
 ```text
 Actions → Deploy over SSH → Run workflow
 ```
-
-## 9. Что можно показать преподавателю
-
-1. Скриншот структуры проекта.
-2. Скриншот успешного `pytest`.
-3. Скриншот успешного `ruff check app tests`.
-4. Скриншот вкладки GitHub Actions с зеленой галочкой.
-5. Скриншот работающего приложения в браузере.
-6. Содержимое файлов `.githooks/pre-commit`, `.githooks/pre-push`, `.github/workflows/ci.yml`.
